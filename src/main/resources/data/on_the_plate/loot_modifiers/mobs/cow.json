@@ -1,5 +1,5 @@
 {
     "type": "on_the_plate:mob_loot_table_modifier",
     "conditions": [],
-    "table": "on_the_plate:cow"
+    "item": "on_the_plate:cow"
 }
