@@ -1,5 +1,5 @@
 {
-    "type": "neoforge:add_table",
+    "type": "on_the_plate:mob_loot_table_modifier",
     "conditions": [],
-    "table": "on_the_plate:test"
+    "table": "on_the_plate:cow"
 }
